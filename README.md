@@ -1,0 +1,47 @@
+# GPT Stickers Skill · 大白龙表情包
+
+**目前仅支持 ChatGPT Work 模式，普通 Chat 模式暂不支持。**
+
+18 张白龙娘中文表情包，涵盖日常问候、斗嘴、鼓励和庆祝。可以点名要图，也可以让白龙根据聊天语气挑选。每张都是 450 × 450 的 PNG，单独保存图片不受模式限制。
+
+[下载完整 ZIP](https://github.com/P1antera/GPT-Stickers-Skill/archive/refs/heads/main.zip) · [查看选图规则](SKILL.md) · [浏览原图](assets/)
+
+## 表情预览
+
+<a href="assets/01.png"><img src="assets/01.png" width="133" alt="01 那当然"></a>
+<a href="assets/02.png"><img src="assets/02.png" width="133" alt="02 笨蛋"></a>
+<a href="assets/03.png"><img src="assets/03.png" width="133" alt="03 啊？"></a>
+<a href="assets/04.png"><img src="assets/04.png" width="133" alt="04 委屈"></a>
+<a href="assets/05.png"><img src="assets/05.png" width="133" alt="05 笑死"></a>
+<a href="assets/06.png"><img src="assets/06.png" width="133" alt="06 别看啦"></a>
+
+
+<a href="assets/07.png"><img src="assets/07.png" width="133" alt="07 来抱抱"></a>
+<a href="assets/08.png"><img src="assets/08.png" width="133" alt="08 给你"></a>
+<a href="assets/09.png"><img src="assets/09.png" width="133" alt="09 晚安"></a>
+<a href="assets/10.png"><img src="assets/10.png" width="133" alt="10 早呀"></a>
+<a href="assets/11.png"><img src="assets/11.png" width="133" alt="11 收到"></a>
+<a href="assets/12.png"><img src="assets/12.png" width="133" alt="12 我看看"></a>
+
+
+<a href="assets/13.png"><img src="assets/13.png" width="133" alt="13 没听见"></a>
+<a href="assets/14.png"><img src="assets/14.png" width="133" alt="14 给你一拳"></a>
+<a href="assets/15.png"><img src="assets/15.png" width="133" alt="15 哄我"></a>
+<a href="assets/16.png"><img src="assets/16.png" width="133" alt="16 加油"></a>
+<a href="assets/17.png"><img src="assets/17.png" width="133" alt="17 好耶"></a>
+<a href="assets/18.png"><img src="assets/18.png" width="133" alt="18 再睡五分"></a>
+
+
+## 使用方法
+
+1. 下载上方 ZIP，保留同一文件夹中的 `SKILL.md` 和 `assets/`。
+2. 在支持自定义技能的 ChatGPT Work 模式中上传压缩包并请助手安装。安装后确认已启用。
+3. 在 Work 对话中试试「发一张哄我」或「用白龙表情包祝我晚安」。
+
+自然接梗不保证每次都触发。只想收藏表情时，点击上方单图即可。
+
+## 维护
+
+新增表情请沿用两位数编号，在 `assets/` 中添加 PNG，同步更新选图规则和预览。保留已有编号，避免旧引用失效。
+
+由 P1antera 整理，图片使用 ChatGPT 生成。非官方作品，与 OpenAI 无隶属关系。

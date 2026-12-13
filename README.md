@@ -45,3 +45,14 @@
 新增表情请沿用两位数编号，在 `assets/` 中添加 PNG，同步更新选图规则和预览。保留已有编号，避免旧引用失效。
 
 由 P1antera 整理，图片使用 ChatGPT 生成。非官方作品，与 OpenAI 无隶属关系。
+
+## 授权与二创
+
+| 内容 | 许可 | 使用方式 |
+| --- | --- | --- |
+| `SKILL.md` 和 `README.md` 的文字 | [MIT](LICENSE) | 可修改、分发及商用。复制全部或实质性部分时须保留版权及许可声明。 |
+| `assets/` 里的表情图片 | [CC BY-NC 4.0](assets/LICENSE.md) | 欢迎非商业分享和二创。分享时请署名、链接原作及许可协议，并注明改动。 |
+
+分享时可复制下面这行，二创版本请在末尾补充改动说明。
+
+> 《大白龙表情包》— [P1antera](https://github.com/P1antera/GPT-Stickers-Skill) · [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)

@@ -2,7 +2,7 @@
 
 **目前仅支持 ChatGPT Work 模式，普通 Chat 模式暂不支持。**
 
-18 张白龙娘中文表情包，涵盖日常问候、斗嘴、鼓励和庆祝。可以点名要图，也可以让白龙根据聊天语气挑选。每张都是 450 × 450 的 PNG，单独保存图片不受模式限制。
+36 张白龙娘中文表情包，涵盖日常问候、斗嘴、鼓励和庆祝。可以点名要图，也可以让白龙根据聊天语气挑选。每张都是 450 × 450 的 PNG，单独保存图片不受模式限制。
 
 [下载完整 ZIP](https://github.com/P1antera/GPT-Stickers-Skill/archive/refs/heads/main.zip) · [查看选图规则](SKILL.md) · [浏览原图](assets/)
 
@@ -31,6 +31,27 @@
 <a href="assets/17.png"><img src="assets/17.png" width="133" alt="17 好耶"></a>
 <a href="assets/18.png"><img src="assets/18.png" width="133" alt="18 再睡五分"></a>
 
+
+<a href="assets/19.png"><img src="assets/19.png" width="133" alt="19 在呢"></a>
+<a href="assets/20.png"><img src="assets/20.png" width="133" alt="20 嗯嗯"></a>
+<a href="assets/21.png"><img src="assets/21.png" width="133" alt="21 好呀"></a>
+<a href="assets/22.png"><img src="assets/22.png" width="133" alt="22 谢谢啦"></a>
+<a href="assets/23.png"><img src="assets/23.png" width="133" alt="23 辛苦啦"></a>
+<a href="assets/24.png"><img src="assets/24.png" width="133" alt="24 真棒"></a>
+
+<a href="assets/25.png"><img src="assets/25.png" width="133" alt="25 等一下"></a>
+<a href="assets/26.png"><img src="assets/26.png" width="133" alt="26 回来啦"></a>
+<a href="assets/27.png"><img src="assets/27.png" width="133" alt="27 回头见"></a>
+<a href="assets/28.png"><img src="assets/28.png" width="133" alt="28 真的假的"></a>
+<a href="assets/29.png"><img src="assets/29.png" width="133" alt="29 无语"></a>
+<a href="assets/30.png"><img src="assets/30.png" width="133" alt="30 嘿嘿"></a>
+
+<a href="assets/31.png"><img src="assets/31.png" width="133" alt="31 我想想"></a>
+<a href="assets/32.png"><img src="assets/32.png" width="133" alt="32 交给我"></a>
+<a href="assets/33.png"><img src="assets/33.png" width="133" alt="33 搞定"></a>
+<a href="assets/34.png"><img src="assets/34.png" width="133" alt="34 我错啦"></a>
+<a href="assets/35.png"><img src="assets/35.png" width="133" alt="35 没事啦"></a>
+<a href="assets/36.png"><img src="assets/36.png" width="133" alt="36 没电了"></a>
 
 ## 使用方法
 

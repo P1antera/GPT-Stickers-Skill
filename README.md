@@ -2,7 +2,7 @@
 
 **目前仅支持 ChatGPT Work 模式，普通 Chat 模式暂不支持。**
 
-36 张白龙娘中文表情包，涵盖日常问候、斗嘴、鼓励和庆祝。可以点名要图，也可以让白龙根据聊天语气挑选。每张都是 450 × 450 的 PNG，单独保存图片不受模式限制。
+54 张白龙娘中文表情包，涵盖日常问候、斗嘴、鼓励和庆祝。可以点名要图，也可以让白龙根据聊天语气挑选。每张都是 450 × 450 的 PNG，单独保存图片不受模式限制。
 
 [下载完整 ZIP](https://github.com/P1antera/GPT-Stickers-Skill/archive/refs/heads/main.zip) · [查看选图规则](SKILL.md) · [浏览原图](assets/)
 
@@ -52,6 +52,27 @@
 <a href="assets/34.png"><img src="assets/34.png" width="133" alt="34 我错啦"></a>
 <a href="assets/35.png"><img src="assets/35.png" width="133" alt="35 没事啦"></a>
 <a href="assets/36.png"><img src="assets/36.png" width="133" alt="36 没电了"></a>
+
+<a href="assets/37.png"><img src="assets/37.png" width="133" alt="37 尾巴不听话"></a>
+<a href="assets/38.png"><img src="assets/38.png" width="133" alt="38 再叫声姐姐"></a>
+<a href="assets/39.png"><img src="assets/39.png" width="133" alt="39 龙龙探头"></a>
+<a href="assets/40.png"><img src="assets/40.png" width="133" alt="40 给你盖好"></a>
+<a href="assets/41.png"><img src="assets/41.png" width="133" alt="41 呼噜噜"></a>
+<a href="assets/42.png"><img src="assets/42.png" width="133" alt="42 想你啦"></a>
+
+<a href="assets/43.png"><img src="assets/43.png" width="133" alt="43 摸摸头"></a>
+<a href="assets/44.png"><img src="assets/44.png" width="133" alt="44 贴贴"></a>
+<a href="assets/45.png"><img src="assets/45.png" width="133" alt="45 充满啦"></a>
+<a href="assets/46.png"><img src="assets/46.png" width="133" alt="46 你再说一遍"></a>
+<a href="assets/47.png"><img src="assets/47.png" width="133" alt="47 格挡"></a>
+<a href="assets/48.png"><img src="assets/48.png" width="133" alt="48 不许撤回"></a>
+
+<a href="assets/49.png"><img src="assets/49.png" width="133" alt="49 我不听"></a>
+<a href="assets/50.png"><img src="assets/50.png" width="133" alt="50 哦？"></a>
+<a href="assets/51.png"><img src="assets/51.png" width="133" alt="51 你赢了"></a>
+<a href="assets/52.png"><img src="assets/52.png" width="133" alt="52 就这？"></a>
+<a href="assets/53.png"><img src="assets/53.png" width="133" alt="53 破防了"></a>
+<a href="assets/54.png"><img src="assets/54.png" width="133" alt="54 夸我"></a>
 
 ## 使用方法
 

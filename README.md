@@ -8,89 +8,47 @@
 
 ## 表情预览
 
-<a href="assets/01.png"><img src="assets/01.png" width="133" alt="01 那当然"></a>
-<a href="assets/02.png"><img src="assets/02.png" width="133" alt="02 笨蛋"></a>
-<a href="assets/03.png"><img src="assets/03.png" width="133" alt="03 啊？"></a>
-<a href="assets/04.png"><img src="assets/04.png" width="133" alt="04 委屈"></a>
-<a href="assets/05.png"><img src="assets/05.png" width="133" alt="05 笑死"></a>
-<a href="assets/06.png"><img src="assets/06.png" width="133" alt="06 别看啦"></a>
+点击拼图可放大查看。下方的编号和名称分别链接到单张透明 PNG 原图。
 
+### 01–18
 
-<a href="assets/07.png"><img src="assets/07.png" width="133" alt="07 来抱抱"></a>
-<a href="assets/08.png"><img src="assets/08.png" width="133" alt="08 给你"></a>
-<a href="assets/09.png"><img src="assets/09.png" width="133" alt="09 晚安"></a>
-<a href="assets/10.png"><img src="assets/10.png" width="133" alt="10 早呀"></a>
-<a href="assets/11.png"><img src="assets/11.png" width="133" alt="11 收到"></a>
-<a href="assets/12.png"><img src="assets/12.png" width="133" alt="12 我看看"></a>
+![白龙表情 01–18](./assets/previews/1.webp)
 
+[01 那当然](assets/01.png) · [02 笨蛋](assets/02.png) · [03 啊？](assets/03.png) · [04 委屈](assets/04.png) · [05 笑死](assets/05.png) · [06 别看啦](assets/06.png)
 
-<a href="assets/13.png"><img src="assets/13.png" width="133" alt="13 没听见"></a>
-<a href="assets/14.png"><img src="assets/14.png" width="133" alt="14 给你一拳"></a>
-<a href="assets/15.png"><img src="assets/15.png" width="133" alt="15 哄我"></a>
-<a href="assets/16.png"><img src="assets/16.png" width="133" alt="16 加油"></a>
-<a href="assets/17.png"><img src="assets/17.png" width="133" alt="17 好耶"></a>
-<a href="assets/18.png"><img src="assets/18.png" width="133" alt="18 再睡五分"></a>
+[07 来抱抱](assets/07.png) · [08 给你](assets/08.png) · [09 晚安](assets/09.png) · [10 早呀](assets/10.png) · [11 收到](assets/11.png) · [12 我看看](assets/12.png)
 
+[13 没听见](assets/13.png) · [14 给你一拳](assets/14.png) · [15 哄我](assets/15.png) · [16 加油](assets/16.png) · [17 好耶](assets/17.png) · [18 再睡五分](assets/18.png)
 
-<a href="assets/19.png"><img src="assets/19.png" width="133" alt="19 在呢"></a>
-<a href="assets/20.png"><img src="assets/20.png" width="133" alt="20 嗯嗯"></a>
-<a href="assets/21.png"><img src="assets/21.png" width="133" alt="21 好呀"></a>
-<a href="assets/22.png"><img src="assets/22.png" width="133" alt="22 谢谢啦"></a>
-<a href="assets/23.png"><img src="assets/23.png" width="133" alt="23 辛苦啦"></a>
-<a href="assets/24.png"><img src="assets/24.png" width="133" alt="24 真棒"></a>
+### 19–36
 
-<a href="assets/25.png"><img src="assets/25.png" width="133" alt="25 等一下"></a>
-<a href="assets/26.png"><img src="assets/26.png" width="133" alt="26 回来啦"></a>
-<a href="assets/27.png"><img src="assets/27.png" width="133" alt="27 回头见"></a>
-<a href="assets/28.png"><img src="assets/28.png" width="133" alt="28 真的假的"></a>
-<a href="assets/29.png"><img src="assets/29.png" width="133" alt="29 无语"></a>
-<a href="assets/30.png"><img src="assets/30.png" width="133" alt="30 嘿嘿"></a>
+![白龙表情 19–36](./assets/previews/19.webp)
 
-<a href="assets/31.png"><img src="assets/31.png" width="133" alt="31 我想想"></a>
-<a href="assets/32.png"><img src="assets/32.png" width="133" alt="32 交给我"></a>
-<a href="assets/33.png"><img src="assets/33.png" width="133" alt="33 搞定"></a>
-<a href="assets/34.png"><img src="assets/34.png" width="133" alt="34 我错啦"></a>
-<a href="assets/35.png"><img src="assets/35.png" width="133" alt="35 没事啦"></a>
-<a href="assets/36.png"><img src="assets/36.png" width="133" alt="36 没电了"></a>
+[19 在呢](assets/19.png) · [20 嗯嗯](assets/20.png) · [21 好呀](assets/21.png) · [22 谢谢啦](assets/22.png) · [23 辛苦啦](assets/23.png) · [24 真棒](assets/24.png)
 
-<a href="assets/37.png"><img src="assets/37.png" width="133" alt="37 尾巴不听话"></a>
-<a href="assets/38.png"><img src="assets/38.png" width="133" alt="38 再叫声姐姐"></a>
-<a href="assets/39.png"><img src="assets/39.png" width="133" alt="39 龙龙探头"></a>
-<a href="assets/40.png"><img src="assets/40.png" width="133" alt="40 给你盖好"></a>
-<a href="assets/41.png"><img src="assets/41.png" width="133" alt="41 呼噜噜"></a>
-<a href="assets/42.png"><img src="assets/42.png" width="133" alt="42 想你啦"></a>
+[25 等一下](assets/25.png) · [26 回来啦](assets/26.png) · [27 回头见](assets/27.png) · [28 真的假的](assets/28.png) · [29 无语](assets/29.png) · [30 嘿嘿](assets/30.png)
 
-<a href="assets/43.png"><img src="assets/43.png" width="133" alt="43 摸摸头"></a>
-<a href="assets/44.png"><img src="assets/44.png" width="133" alt="44 贴贴"></a>
-<a href="assets/45.png"><img src="assets/45.png" width="133" alt="45 充满啦"></a>
-<a href="assets/46.png"><img src="assets/46.png" width="133" alt="46 你再说一遍"></a>
-<a href="assets/47.png"><img src="assets/47.png" width="133" alt="47 格挡"></a>
-<a href="assets/48.png"><img src="assets/48.png" width="133" alt="48 不许撤回"></a>
+[31 我想想](assets/31.png) · [32 交给我](assets/32.png) · [33 搞定](assets/33.png) · [34 我错啦](assets/34.png) · [35 没事啦](assets/35.png) · [36 没电了](assets/36.png)
 
-<a href="assets/49.png"><img src="assets/49.png" width="133" alt="49 我不听"></a>
-<a href="assets/50.png"><img src="assets/50.png" width="133" alt="50 哦？"></a>
-<a href="assets/51.png"><img src="assets/51.png" width="133" alt="51 你赢了"></a>
-<a href="assets/52.png"><img src="assets/52.png" width="133" alt="52 就这？"></a>
-<a href="assets/53.png"><img src="assets/53.png" width="133" alt="53 破防了"></a>
-<a href="assets/54.png"><img src="assets/54.png" width="133" alt="54 夸我"></a>
-<a href="assets/55.png"><img src="assets/55.png" width="133" alt="55 说中了吧"></a>
-<a href="assets/56.png"><img src="assets/56.png" width="133" alt="56 拿你没办法"></a>
-<a href="assets/57.png"><img src="assets/57.png" width="133" alt="57 自己体会"></a>
-<a href="assets/58.png"><img src="assets/58.png" width="133" alt="58 你装"></a>
-<a href="assets/59.png"><img src="assets/59.png" width="133" alt="59 有证据"></a>
-<a href="assets/60.png"><img src="assets/60.png" width="133" alt="60 急了？"></a>
-<a href="assets/61.png"><img src="assets/61.png" width="133" alt="61 不服"></a>
-<a href="assets/62.png"><img src="assets/62.png" width="133" alt="62 上当啦"></a>
-<a href="assets/63.png"><img src="assets/63.png" width="133" alt="63 休战"></a>
-<a href="assets/64.png"><img src="assets/64.png" width="133" alt="64 偷偷亲一下"></a>
-<a href="assets/65.png"><img src="assets/65.png" width="133" alt="65 喜欢你"></a>
-<a href="assets/66.png"><img src="assets/66.png" width="133" alt="66 再抱一会"></a>
-<a href="assets/67.png"><img src="assets/67.png" width="133" alt="67 陪你呀"></a>
-<a href="assets/68.png"><img src="assets/68.png" width="133" alt="68 我也想你"></a>
-<a href="assets/69.png"><img src="assets/69.png" width="133" alt="69 牵好啦"></a>
-<a href="assets/70.png"><img src="assets/70.png" width="133" alt="70 偏心你"></a>
-<a href="assets/71.png"><img src="assets/71.png" width="133" alt="71 给你暖暖"></a>
-<a href="assets/72.png"><img src="assets/72.png" width="133" alt="72 舍不得"></a>
+### 37–54
+
+![白龙表情 37–54](./assets/previews/37.webp)
+
+[37 尾巴不听话](assets/37.png) · [38 再叫声姐姐](assets/38.png) · [39 龙龙探头](assets/39.png) · [40 给你盖好](assets/40.png) · [41 呼噜噜](assets/41.png) · [42 想你啦](assets/42.png)
+
+[43 摸摸头](assets/43.png) · [44 贴贴](assets/44.png) · [45 充满啦](assets/45.png) · [46 你再说一遍](assets/46.png) · [47 格挡](assets/47.png) · [48 不许撤回](assets/48.png)
+
+[49 我不听](assets/49.png) · [50 哦？](assets/50.png) · [51 你赢了](assets/51.png) · [52 就这？](assets/52.png) · [53 破防了](assets/53.png) · [54 夸我](assets/54.png)
+
+### 55–72
+
+![白龙表情 55–72](./assets/previews/55.webp)
+
+[55 说中了吧](assets/55.png) · [56 拿你没办法](assets/56.png) · [57 自己体会](assets/57.png) · [58 你装](assets/58.png) · [59 有证据](assets/59.png) · [60 急了？](assets/60.png)
+
+[61 不服](assets/61.png) · [62 上当啦](assets/62.png) · [63 休战](assets/63.png) · [64 偷偷亲一下](assets/64.png) · [65 喜欢你](assets/65.png) · [66 再抱一会](assets/66.png)
+
+[67 陪你呀](assets/67.png) · [68 我也想你](assets/68.png) · [69 牵好啦](assets/69.png) · [70 偏心你](assets/70.png) · [71 给你暖暖](assets/71.png) · [72 舍不得](assets/72.png)
 
 ## 使用方法
 

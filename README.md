@@ -2,7 +2,7 @@
 
 **ChatGPT Work 模式和 Dot 均已实测可用，普通 Chat 模式暂不支持。**
 
-54 张白龙娘中文表情包，涵盖日常问候、斗嘴、鼓励和庆祝。可以点名要图，也可以让白龙根据聊天语气挑选。每张都是 450 × 450 的 PNG，单独保存图片不受模式限制。
+72 张白龙娘中文表情包，涵盖日常问候、斗嘴、鼓励和庆祝。可以点名要图，也可以让白龙根据聊天语气挑选。每张都是 450 × 450 的 PNG，单独保存图片不受模式限制。
 
 [下载完整 ZIP](https://github.com/P1antera/GPT-Stickers-Skill/archive/refs/heads/main.zip) · [查看选图规则](SKILL.md) · [浏览原图](assets/)
 
@@ -73,6 +73,24 @@
 <a href="assets/52.png"><img src="assets/52.png" width="133" alt="52 就这？"></a>
 <a href="assets/53.png"><img src="assets/53.png" width="133" alt="53 破防了"></a>
 <a href="assets/54.png"><img src="assets/54.png" width="133" alt="54 夸我"></a>
+<a href="assets/55.png"><img src="assets/55.png" width="133" alt="55 说中了吧"></a>
+<a href="assets/56.png"><img src="assets/56.png" width="133" alt="56 拿你没办法"></a>
+<a href="assets/57.png"><img src="assets/57.png" width="133" alt="57 自己体会"></a>
+<a href="assets/58.png"><img src="assets/58.png" width="133" alt="58 你装"></a>
+<a href="assets/59.png"><img src="assets/59.png" width="133" alt="59 有证据"></a>
+<a href="assets/60.png"><img src="assets/60.png" width="133" alt="60 急了？"></a>
+<a href="assets/61.png"><img src="assets/61.png" width="133" alt="61 不服"></a>
+<a href="assets/62.png"><img src="assets/62.png" width="133" alt="62 上当啦"></a>
+<a href="assets/63.png"><img src="assets/63.png" width="133" alt="63 休战"></a>
+<a href="assets/64.png"><img src="assets/64.png" width="133" alt="64 偷偷亲一下"></a>
+<a href="assets/65.png"><img src="assets/65.png" width="133" alt="65 喜欢你"></a>
+<a href="assets/66.png"><img src="assets/66.png" width="133" alt="66 再抱一会"></a>
+<a href="assets/67.png"><img src="assets/67.png" width="133" alt="67 陪你呀"></a>
+<a href="assets/68.png"><img src="assets/68.png" width="133" alt="68 我也想你"></a>
+<a href="assets/69.png"><img src="assets/69.png" width="133" alt="69 牵好啦"></a>
+<a href="assets/70.png"><img src="assets/70.png" width="133" alt="70 偏心你"></a>
+<a href="assets/71.png"><img src="assets/71.png" width="133" alt="71 给你暖暖"></a>
+<a href="assets/72.png"><img src="assets/72.png" width="133" alt="72 舍不得"></a>
 
 ## 使用方法
 
